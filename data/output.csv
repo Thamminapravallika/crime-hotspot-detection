@@ -1,0 +1,6 @@
+state,latitude,longitude,crime_type,cluster,crime_density
+Telangana,17.385,78.4867,Theft,-1,5
+Maharashtra,19.076,72.8777,Robbery,-1,5
+Delhi,28.7041,77.1025,Murder,-1,5
+Karnataka,12.9716,77.5946,Theft,-1,5
+Tamil Nadu,13.0827,80.2707,Assault,-1,5
